@@ -1,0 +1,148 @@
+.skills-section {
+    background: linear-gradient(180deg, var(--color-bg-secondary) 0%, var(--color-bg-primary) 100%);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-md);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.skill-category {
+    padding: var(--spacing-lg);
+    text-align: center;
+}
+
+.category-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto var(--spacing-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    transition: var(--transition-normal);
+}
+
+.icon-cyan {
+    color: var(--color-neon-cyan);
+}
+
+.icon-magenta {
+    color: var(--color-neon-magenta);
+}
+
+.icon-purple {
+    color: var(--color-neon-purple);
+}
+
+.icon-blue {
+    color: var(--color-neon-blue);
+}
+
+.skill-category:hover .category-icon {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 0 30px currentColor;
+}
+
+.skill-category h3 {
+    font-size: 1.5rem;
+    margin-bottom: var(--spacing-md);
+    color: var(--color-text-primary);
+}
+
+.skills-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-md);
+}
+
+.skill-item {
+    text-align: left;
+}
+
+.skill-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-xs);
+}
+
+.skill-name {
+    font-weight: 600;
+    color: var(--color-text-primary);
+    font-size: 0.95rem;
+}
+
+.skill-percentage {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: var(--color-text-secondary);
+}
+
+.skill-bar {
+    height: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+.skill-progress {
+    height: 100%;
+    border-radius: 10px;
+    position: relative;
+    transition: var(--transition-slow);
+}
+
+.progress-cyan {
+    background: linear-gradient(90deg, var(--color-neon-cyan), var(--color-neon-blue));
+    box-shadow: 0 0 10px var(--color-neon-cyan);
+}
+
+.progress-magenta {
+    background: linear-gradient(90deg, var(--color-neon-magenta), var(--color-neon-purple));
+    box-shadow: 0 0 10px var(--color-neon-magenta);
+}
+
+.progress-purple {
+    background: linear-gradient(90deg, var(--color-neon-purple), var(--color-neon-magenta));
+    box-shadow: 0 0 10px var(--color-neon-purple);
+}
+
+.progress-blue {
+    background: linear-gradient(90deg, var(--color-neon-blue), var(--color-neon-cyan));
+    box-shadow: 0 0 10px var(--color-neon-blue);
+}
+
+.skill-progress::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}

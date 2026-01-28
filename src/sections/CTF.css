@@ -1,0 +1,245 @@
+.ctf-section {
+    background: var(--color-bg-secondary);
+}
+
+.terminal-container {
+    max-width: 900px;
+    margin: 0 auto var(--spacing-xl);
+    background: var(--color-bg-tertiary);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(0, 255, 255, 0.2);
+}
+
+.terminal-header {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem var(--spacing-sm);
+    background: rgba(0, 0, 0, 0.3);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.terminal-buttons {
+    display: flex;
+    gap: 0.5rem;
+    margin-right: var(--spacing-sm);
+}
+
+.terminal-btn {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.terminal-btn-red {
+    background: #ff5f56;
+}
+
+.terminal-btn-yellow {
+    background: #ffbd2e;
+}
+
+.terminal-btn-green {
+    background: #27c93f;
+}
+
+.terminal-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--color-text-secondary);
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+}
+
+.terminal-body {
+    padding: var(--spacing-md);
+    min-height: 300px;
+    background: #0d1117;
+}
+
+.terminal-text {
+    font-family: var(--font-mono);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--color-neon-cyan);
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+.terminal-cursor {
+    color: var(--color-neon-cyan);
+    animation: blink 1s step-end infinite;
+}
+
+.ctf-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+}
+
+.ctf-subsection {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.subsection-header {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-md);
+    color: var(--color-neon-cyan);
+}
+
+.subsection-header h3 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.writeups-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.writeup-card {
+    padding: var(--spacing-md);
+}
+
+.writeup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-sm);
+}
+
+.writeup-card h4 {
+    font-size: 1.15rem;
+    margin: 0;
+    color: var(--color-text-primary);
+    flex: 1;
+}
+
+.writeup-card p {
+    color: var(--color-text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: var(--spacing-md);
+    line-height: 1.5;
+}
+
+.writeup-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.difficulty-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.difficulty-easy {
+    background: rgba(16, 185, 129, 0.2);
+    color: var(--color-neon-green);
+    border: 1px solid var(--color-neon-green);
+}
+
+.difficulty-medium {
+    background: rgba(251, 191, 36, 0.2);
+    color: #fbbf24;
+    border: 1px solid #fbbf24;
+}
+
+.difficulty-hard {
+    background: rgba(239, 68, 68, 0.2);
+    color: #ef4444;
+    border: 1px solid #ef4444;
+}
+
+.category-tag {
+    padding: 0.25rem 0.75rem;
+    background: rgba(168, 85, 247, 0.2);
+    border: 1px solid var(--color-neon-purple);
+    border-radius: var(--radius-sm);
+    font-size: 0.85rem;
+    color: var(--color-neon-purple);
+    font-family: var(--font-mono);
+}
+
+.writeup-date {
+    font-size: 0.85rem;
+    color: var(--color-text-tertiary);
+    font-family: var(--font-mono);
+}
+
+.challenges-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.challenge-card {
+    padding: var(--spacing-md);
+}
+
+.challenge-card h4 {
+    font-size: 1.25rem;
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-text-primary);
+}
+
+.challenge-card p {
+    color: var(--color-text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: var(--spacing-md);
+    line-height: 1.5;
+}
+
+.challenge-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.solves-count {
+    padding: 0.25rem 0.75rem;
+    background: rgba(0, 255, 255, 0.1);
+    border: 1px solid rgba(0, 255, 255, 0.3);
+    border-radius: var(--radius-sm);
+    font-size: 0.85rem;
+    color: var(--color-neon-cyan);
+    font-family: var(--font-mono);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .terminal-body {
+        padding: var(--spacing-sm);
+        min-height: 250px;
+    }
+
+    .terminal-text {
+        font-size: 0.85rem;
+    }
+
+    .writeups-grid,
+    .challenges-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .writeup-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
